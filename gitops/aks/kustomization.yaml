@@ -13,12 +13,12 @@ replicas:
 images:
 - name: YOUR_ACR.azurecr.io/gcs-backend
   newName: gcsdroneacr.azurecr.io/gcs-backend
-  newTag: v10
-  digest: sha256:f7a4516c999903184daa36e65ac4d845b14aba76f841478432a459c7ac0cd460
+  newTag: v14
+  digest: sha256:100616914fc36d719e5173e4d2d30f475e27b26a143475d56a739ed6fb54a339
 - name: YOUR_ACR.azurecr.io/gcs-frontend
   newName: gcsdroneacr.azurecr.io/gcs-frontend
-  newTag: v10
-  digest: sha256:152076cd3316fa729a07f12b4f9b37fd047ea65d9a897725be2ee91a6dcfd600
+  newTag: v14
+  digest: sha256:6320d2e85d2c1c3c72bd084b9257d55b214c8404d14f811274eff57cc6b37f9b
 configMapGenerator:
 - name: gcs-config
   behavior: merge
