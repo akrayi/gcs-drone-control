@@ -6,7 +6,7 @@ COPY . .
 RUN npm run build
 
 # Use the distribution's patched NGINX without version-pinned optional modules.
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk upgrade --no-cache \
     && apk add --no-cache 'nginx>=1.30.7-r0' \
     && mkdir -p /usr/share/nginx/html /etc/nginx/conf.d \
